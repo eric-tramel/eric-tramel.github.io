@@ -19,6 +19,10 @@ Eric's site includes a blog on ML engineering and agent tooling, a research arch
 
 - [Research Archive](https://eric-tramel.github.io/research/) covers talks, preprints, books, chapters, articles, patents, and conference papers by year, topic, and format.
 
+## Open Projects
+
+- [Open Projects](https://eric-tramel.github.io/projects/) lists GitHub repositories for agent tools, research software, machine learning, and experiments.
+
 ## About
 
 - [About](https://eric-tramel.github.io/about.md): Academic bio and professional experience
