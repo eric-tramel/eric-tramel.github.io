@@ -1,11 +1,28 @@
 ---
-title: "Federated learning challenges and opportunities: An outlook"
-authors: "Jie Ding & Eric Tramel & Anit Kumar Sahu & Shuang Wu & Salman Avestimehr & Tao Zhang"
+title: "Federated Learning Challenges and Opportunities: An Outlook"
+authors: "Jie Ding, Eric W. Tramel, Anit Kumar Sahu, Shuang Wu, Salman Avestimehr, Tao Zhang"
 pubtype: conf
 year: 2022
-in: "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)"
+in: "Proc. IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP)"
+topic: ai-privacy
+image: /assets/images/publications/fl-outlook.webp
+imageCaption: "Figure 1. Federated learning across devices."
+imagePage: 1
 abstract: >-
   Federated learning (FL) has been developed as a promising framework to leverage the resources of edge devices, enhance customers' privacy, comply with regulations, and reduce development costs. Although many methods and applications have been developed for FL, several critical challenges for practical FL systems remain unaddressed. This paper provides an outlook on FL development as part of the ICASSP 2022 special session entitled "Frontiers of Federated Learning: Applications, Challenges, and Opportunities." The outlook is categorized into five emerging directions of FL, namely algorithm foundation, personalization, hardware and security constraints, lifelong learning, and nonstandard data. Our unique perspectives are backed by practical observations from large-scale federated systems for edge devices.
   
-link: https://ieeexplore.ieee.org/abstract/document/9746925/
+bibtex: >-
+  @inproceedings{DTS2022,
+    author = {Jie Ding and {Eric W. Tramel} and Anit Kumar Sahu and Shuang Wu and Salman Avestimehr and Tao Zhang},
+    booktitle = {Proc. {IEEE} International Conference on Acoustics, Speech, and Signal Processing ({ICASSP})},
+    doi = {10.1109/ICASSP43922.2022.9746925},
+    keywords = {ai-privacy},
+    month = {May},
+    pages = {8752--8756},
+    title = {{\href{https://doi.org/10.1109/ICASSP43922.2022.9746925}{Federated Learning Challenges and Opportunities: An Outlook}}},
+    year = {2022},
+  }
+  
+link: https://doi.org/10.1109/ICASSP43922.2022.9746925
+linkpdf: https://arxiv.org/pdf/2202.00807
 ---

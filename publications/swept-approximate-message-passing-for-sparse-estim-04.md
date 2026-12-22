@@ -1,11 +1,33 @@
 ---
 title: "Swept Approximate Message Passing for Sparse Estimation"
-authors: "Andre Manoel & Florent Krzakala & Eric W. Tramel & Lenka Zdeborova"
+authors: "Andre Manoel, Florent Krzakala, Eric W. Tramel, Lenka Zdeborová"
 pubtype: conf
 year: 2015
-in: "Proceedings of ICML"
+in: "Proc. 32nd International Conference on Machine Learning (ICML)"
+topic: compressed-sensing
+star: true
+image: /assets/images/mtk2015.png
+imageCaption: "At the top, convergence behavior of AMP and SwAMP are compared for CS signal reconstruction for correlated sensing matrices on sparse signals of size \\(N = 10^4\\) and sparsity \\(\\rho = 0.2\\) with noise variance \\(\\Delta = 10^{−8}\\). The projec- tors have been created according to (30) and are rank-deficient for \\(\\eta < \\alpha = 0.6\\). At the bottom, a comparison between log- scale average reconstruction MSE obtained by SwAMP , BPDN, adaptive Lasso, and \\(\\ell_p\\) regularization is given for signals of size \\(N = 1024\\) for \\(\\Delta=10−8\\), \\(\\rho=0.2\\),and \\(\\alpha=0.6\\)."
+videoPoster: /assets/images/publications/swamp.webp
 abstract: >-
-  Approximate Message Passing (AMP) has been shown to be a superior method for inference problems, such as the recovery of signals from sets of noisy, lower-dimensionality measurements, both in terms of reconstruction accuracy and in computational efficiency. However, AMP suffers from serious convergence issues in contexts that do not exactly match its assumptions. We propose a new approach to stabilizing AMP in these contexts by applying AMP updates to individual coefficients rather than in parallel. Our results show that this change to the AMP iteration can provide theoretically expected, but hitherto unobtainable, performance for problems on which the standard AMP iteration diverges. Additionally, we find that the computational costs of this swept coefficient update scheme is not unduly burdensome, allowing it to be applied efficiently to signals of large dimensionality.
+  Approximate Message Passing (AMP) has been shown to be a superior method for inference problems, such as the recovery of signals from sets of noisy, lower-dimensionality measurements, both in terms of reconstruction accuracy and in computational efficiency. However, AMP suffers from serious convergence issues in contexts that do not exactly match its assumptions. We propose a new approach to stabilizing AMP in these contexts by applying AMP updates to individual coefficients rather than in parallel. Our results show that this change to the AMP iteration can provide expected, but hitherto unobtainable, performance for problems on which the standard AMP iteration diverges. Additionally, we find that the computational costs of this *swept* coefficient update scheme is not unduly burden- some, allowing it to be applied efficiently to signals of large dimensionality.
+bibtex: >-
+  @conference{mtk2015,
+    author = {Andre Manoel and Florent Krzakala and {Eric W. Tramel} and Lenka Zdeborov{\'a}},
+    booktitle = {Proc. 32nd International Conference on Machine Learning ({ICML)}},
+    keywords = {compressed-sensing},
+    month = {July},
+    pages = {1123--1132},
+    title = {{\href{https://proceedings.mlr.press/v37/manoel15.html}{Swept Approximate Message Passing for Sparse Estimation}}},
+    volume = {37},
+    year = {2015},
+  }
   
-link: https://proceedings.mlr.press/v37/manoel15.html
+link: http://proceedings.mlr.press/v37/manoel15.html
+linkpdf: http://proceedings.mlr.press/v37/manoel15.pdf
+linkcode: https://github.com/eric-tramel/SwAMP-Demo
+linktalk: https://www.videolectures.net/videos/icml2015_tramel_sparse_estimation
+linkslides: /assets/doc/SwampSlides.pdf
+linkposter: /assets/doc/SwampPoster.pdf
+jemoji: ":star:"
 ---

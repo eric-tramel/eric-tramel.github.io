@@ -1,11 +1,26 @@
 ---
-title: "Intensity-only optical compressive imaging using a multiply scattering material and a double phase retrieval approach"
-authors: "Boshra Rajaei & Eric W Tramel & Sylvain Gigan & Florent Krzakala & Laurent Daudet"
-pubtype: article
+title: "Intensity-only Optical Compressive Imaging Using a Multiply Scattering Material and a Double Phase Retrieval Approach"
+authors: "Boshra Rajaei, Eric W. Tramel, Sylvain Gigan, Florent Krzakala, Laurent Daudet"
+pubtype: conf
 year: 2016
-in: "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)"
+in: "Proc. IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP)"
+topic: compressed-sensing
+image: /assets/images/rtg2016.png
+imageCaption: "Experimental setup of the imager, from [9]. A monochromatic laser at 532 nm is expanded by a telescope and illuminates an SLM, here, a Texas Instruments DLP9500 DMD with \\(1920\\times 1080\\) pixels. The light beam carrying the image is then focused on a random medium by means of a microscope lens. Here, the medium is a thick (several tens of microns) opaque layer of Zinc Oxide nanoparticles deposited on a glass slide. The transmitted light is collected on the far side by a second lens, passes through a polarizer, and is detected by an AVT PIKE F-100 monochrome CCD camera. Note that the DMD is only for calibration and display and is not part of the imager itself."
 abstract: >-
   In this paper, the problem of compressive imaging is addressed using natural randomization by means of a multiply scattering medium. To utilize the medium in this way, its corresponding transmission matrix must be estimated. For calibration purposes, we use a digital micromirror device (DMD) as a simple, cheap, and high-resolution binary intensity modulator. We propose a phase retrieval algorithm which is well adapted to intensity-only measurements on the camera, and to the input binary intensity patterns, both to estimate the complex transmission matrix as well as image reconstruction. We demonstrate promising experimental results for the proposed double phase retrieval algorithm using the MNIST dataset of handwritten digits as example images.
   
-link: https://ieeexplore.ieee.org/abstract/document/7472439/
+bibtex: >-
+  @conference{btg2016,
+    author = {Boshra Rajaei and {Eric W. Tramel} and Sylvain Gigan and Florent Krzakala and Laurent Daudet},
+    booktitle = {Proc. {IEEE} International Conference on Acoustics, Speech, and Signal Processing ({ICASSP})},
+    keywords = {compressed-sensing},
+    month = {March},
+    pages = {4054--4058},
+    title = {Intensity-only Optical Compressive Imaging Using a Multiply Scattering Material and a Double Phase Retrieval Approach},
+    year = {2016},
+  }
+  
+link: http://arxiv.org/abs/1510.01098
+linkpdf: http://arxiv.org/pdf/1510.01098v2.pdf
 ---

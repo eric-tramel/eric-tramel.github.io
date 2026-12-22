@@ -1,11 +1,23 @@
 ---
-title: "Statistical Physics, Optimization, Inference, and Message-Passing Algorithms: Lecture Notes of the Les Houches School of Physics: Special Issue, October 2013"
-authors: "Florent Krzakala & Federico Ricci-Tersenghi & Lenka Zdeborová & Riccardo Zecchina & Eric W Tramel & Leticia F Cugliandolo"
-pubtype: article
-year: 2016
+title: "Statistical Physics, Optimization, Inference, and Message-Passing Algorithms"
+authors: "Florent Krzakala, Federico Ricci-Tersenghi, Lenka Zdeborová, Riccardo Zecchina, Eric W. Tramel, Leticia F. Cugliandolo (editors)"
+pubtype: book
+year: 2015
 in: "Oxford University Press"
+topic: stat-phys
+image: /assets/images/krz2016.jpg
 abstract: >-
   In the last decade, there have been an increasing convergence of interest and methods between theoretical physics and fields as diverse as probability, machine learning, optimization and compressed sensing. In particular, many theoretical and applied works in statistical physics and computer science have relied on the use of message passing algorithms and their connection to statistical physics of spin glasses. The aim of this book, especially adapted to PhD students, post-docs, and young researchers, is to present the background necessary for entering this fast developing field.
+bibtex: >-
+  @book{krz2015,
+    doi = {10.1093/acprof:oso/9780198743736.001.0001},
+    editor = {Florent Krzakala and Federico Ricci-Tersenghi and Lenka Zdeborov{\'a} and Riccardo Zecchina and {Eric W. Tramel} and Leticia F. Cugliandolo},
+    keywords = {stat-phys},
+    publisher = {Oxford University Press},
+    title = {Statistical Physics, Optimization, Inference, and Message-Passing Algorithms},
+    year = {2015},
+  }
   
-link: https://books.google.com/books?hl=en&lr=&id=scUBCwAAQBAJ&oi=fnd&pg=PP1&dq=info:CD1OcdRnqmwJ:scholar.google.com&ots=iTJZkjHUE4&sig=U3rsMFg-rSSbOM7WL8SelRwSoAA
+link: https://doi.org/10.1093/acprof:oso/9780198743736.001.0001
+linkpdf: http://www.lps.ens.fr/~krzakala/LESHOUCHES2013/book.htm
 ---
