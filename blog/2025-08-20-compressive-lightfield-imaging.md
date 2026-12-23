@@ -6,11 +6,7 @@ tags: ["imaging", "patents", "computational-photography"]
 author: erictramel
 ---
 
-# Compressive Lightfield Imaging
-
-      Patent
-
-      [Systems and methods for compressive light sensing using multiple spatial light modulators](https://patents.google.com/patent/US9160900B2/en).
+*Patent · [Systems and methods for compressive light sensing using multiple spatial light modulators](https://patents.google.com/patent/US9160900B2/en).*
 
 **Abstract.** Systems and methods for capturing light field information including spatial and angular information using an image pickup device that includes an image sensor and at least one spatial light modulator (SLM) take multiple captures of a scene using the at least one SLM to obtain coded projections of a light field of the scene, wherein each capture is taken using at least one pattern on the at least one SLM, and recover light field data using a reconstruction process on the obtained coded projections of the light field.
 

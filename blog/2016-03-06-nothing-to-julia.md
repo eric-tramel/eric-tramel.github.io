@@ -6,8 +6,6 @@ tags: ["build", "software", "Julia", "Jupyter", "Python"]
 author: erictramel
 ---
 
-# Nothing to Julia in Minutes
-
 ## OS X Command Line Tools
 The first step before doing anything else will be to make sure that we have our OS X basic command-lined dev tools. You probably won't use these tools far into the future, but having these will allow us to bootstrap into the software we want later.
 
